@@ -1,0 +1,6 @@
+{
+  "name": "DoseKeeper",
+  "description": "Offline medicine reminder, family profile manager, and expiry & stock tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
